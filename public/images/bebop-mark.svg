@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" data-vc-generated-classes="cls:1" viewBox="0 0 295.218 426.111">
+  <defs>
+    <style>
+      .cls-1{fill:#ffffff}
+    </style>
+  </defs>
+  <title>Asset 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="0,170.444 0,85.222 73.805,42.611 147.609,0 221.414,42.611 295.218,85.222 295.218,170.444 221.414,213.055 295.218,255.667 295.218,340.889 221.414,383.5 147.609,426.111 73.805,383.5 0,340.889 0,255.667" class="cls-1"/>
+  </g>
+</svg>
