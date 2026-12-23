@@ -1,5 +1,6 @@
 import { Eyebrow } from "./Eyebrow";
 import { FeatureCard } from "./FeatureCard";
+import { MoreFeatures } from "./MoreFeatures";
 import { features, featuresSection } from "@/content/landing";
 
 export function Features() {
@@ -16,6 +17,7 @@ export function Features() {
             <FeatureCard key={f.title} feature={f} />
           ))}
         </div>
+        <MoreFeatures />
       </div>
     </section>
   );

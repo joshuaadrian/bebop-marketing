@@ -228,6 +228,109 @@ h2 { font-size: 72px; line-height: 1; margin-top: 14px; }
 .fcard p { margin-top: 10px; font-size: 15.5px; line-height: 24px; color: var(--muted); }
 .tags { display: flex; gap: 6px; margin-top: auto; padding-top: 18px; flex-wrap: wrap; }
 
+/* ---------- More features (extension of Features) ---------- */
+/* Gap below the 9 cards is 72px shorter than the normal section bottom (120px → 48px). */
+.more { margin-top: 48px; }
+.mhead {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.mhead h2 { font-size: 56px; margin-top: 14px; }
+.mpanel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.mcols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  padding: 14px 12px 6px;
+}
+.mgroup-playback,
+.mgroup-library { grid-column: 1; }
+.mgroup-sharing { grid-column: 2; grid-row: 1; }
+.mgroup-macHome { grid-column: 2; }
+.mgroup-find { grid-column: 3; grid-row: 1; }
+.mgroup-macExtras,
+.mgroup-iosExtras { grid-column: 3; }
+.mgroup { padding: 20px 24px 22px; }
+.ghead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.gicon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: var(--highlight);
+  background: rgba(50, 168, 158, 0.16);
+  border: 1px solid rgba(50, 168, 158, 0.35);
+  flex: none;
+}
+.ghead h3 { font-size: 26px; line-height: 1; }
+.ghead .tag { margin-left: auto; }
+.mgroup ul { list-style: none; }
+.mgroup li {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 5px 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: rgba(235, 235, 245, 0.82);
+}
+.dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--teal-1);
+  margin-top: 8px;
+}
+.lt .tag {
+  margin-left: 8px;
+  vertical-align: 1px;
+}
+.fmts {
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 36px;
+  background: rgba(255, 255, 255, 0.015);
+}
+.flabel {
+  font-family: var(--font-mono);
+  font-weight: 300;
+  font-size: 12px;
+  letter-spacing: 2.4px;
+  color: var(--highlight);
+  flex: none;
+}
+.flist { display: flex; flex-wrap: wrap; gap: 8px; }
+.fmt {
+  font-family: var(--font-mono);
+  font-weight: 300;
+  font-size: 13px;
+  letter-spacing: 1.2px;
+  color: rgba(235, 235, 245, 0.86);
+  padding: 5px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+}
+
 /* ---------- Platforms ---------- */
 .pgrid { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: var(--gap); }
 .pcard { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; }
@@ -355,6 +458,20 @@ a.support-email:hover, .foot-links a:hover { text-decoration: underline; }
   .pgrid { grid-template-columns: repeat(2, 1fr); }
   .pgrid .pcard:first-child { grid-column: 1 / -1; }
   .nav-inner { gap: 28px; }
+  /* More features: 2 columns, document order */
+  .mcols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mgroup-playback,
+  .mgroup-library,
+  .mgroup-sharing,
+  .mgroup-macHome,
+  .mgroup-find,
+  .mgroup-macExtras,
+  .mgroup-iosExtras {
+    grid-column: auto;
+    grid-row: auto;
+  }
 }
 
 /* Below 768: phone */
@@ -384,6 +501,24 @@ a.support-email:hover, .foot-links a:hover { text-decoration: underline; }
   .fart { width: 96px; height: 96px; }
   .ficon { margin-bottom: 16px; }
   .fcard h3 { font-size: 27px; }
+  /* Gap below cards is 48px shorter than the normal section bottom (72px → 24px). */
+  .more { margin-top: 24px; }
+  .mhead { margin-bottom: 28px; }
+  .mhead h2 { font-size: 40px; }
+  .mpanel { border-radius: 18px; }
+  .mcols {
+    display: block;
+    padding: 6px 4px 4px;
+  }
+  .mgroup { padding: 18px 18px 14px; }
+  .ghead h3 { font-size: 24px; }
+  .mgroup li { font-size: 14.5px; line-height: 21px; }
+  .fmts {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 20px;
+  }
   .pgrid { grid-template-columns: 1fr; }
   .pgrid .pcard:first-child { grid-column: auto; }
   .pvis { height: 300px; }

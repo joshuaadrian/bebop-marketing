@@ -110,6 +110,111 @@ export const features: Feature[] = [
   },
 ];
 
+export type MoreFeatureIcon =
+  | "playback"
+  | "library"
+  | "sharing"
+  | "macHome"
+  | "find"
+  | "macExtras"
+  | "iosExtras";
+
+export type MoreFeatureItem = {
+  text: string;
+  tag?: string;
+};
+
+export type MoreFeatureGroup = {
+  title: string;
+  icon: MoreFeatureIcon;
+  tag?: string;
+  items: MoreFeatureItem[];
+};
+
+export const moreFeaturesSection = {
+  eyebrow: "MORE FEATURES",
+  heading: "And plenty more",
+  sub: "Smaller tools that come with Bebop. Tags show where a feature is Mac‑only or iOS‑only.",
+  formatsLabel: "FORMATS",
+  formats: ["MP3", "M4A", "AAC", "WAV", "AIFF", "FLAC", "ALAC", "M4B", "CAF"],
+};
+
+/** Desktop columns: [Playback, Library], [Sharing, Mac Home], [Find, Mac extras, iOS extras]. */
+export const moreFeatureGroups: MoreFeatureGroup[] = [
+  {
+    title: "Playback",
+    icon: "playback",
+    items: [
+      { text: "10-band EQ with presets, a preamp and your own custom presets" },
+      { text: "Gapless playback, with optional crossfade" },
+      { text: "ReplayGain loudness normalization" },
+      { text: "Word-by-word synced lyrics" },
+      { text: "Resume where you left off" },
+      { text: "Lock-screen and AirPods controls" },
+    ],
+  },
+  {
+    title: "Library & tagging",
+    icon: "library",
+    items: [
+      { text: "Find Missing Info, filling in blanks from Discogs and MusicBrainz" },
+      { text: "Fix tags from file names" },
+      { text: "Rename files to the Bebop format" },
+      { text: "Match label spellings", tag: "MAC" },
+      { text: "WAV/AIFF conversion on import" },
+      { text: "Write tags to MP3, FLAC and M4A files" },
+    ],
+  },
+  {
+    title: "Sharing & transfer",
+    icon: "sharing",
+    items: [
+      { text: "Share playlists by @username, no account needed" },
+      { text: "Import and export .bebopplaylist files" },
+      { text: "Import and export M3U playlists" },
+      { text: "Back up and transfer between Macs and iOS (.bebopbackup)" },
+    ],
+  },
+  {
+    title: "Mac Home",
+    icon: "macHome",
+    tag: "MAC",
+    items: [
+      { text: "Spin Something picks something from your library" },
+      { text: "Favorite Labels \u201cGoodies\u201d mix" },
+      { text: "Rediscover, a row of your least‑played artists" },
+    ],
+  },
+  {
+    title: "Find & personalize",
+    icon: "find",
+    items: [
+      { text: "Search filters: year:, genre:, label:" },
+      { text: "Themes and highlight colors" },
+    ],
+  },
+  {
+    title: "Mac extras",
+    icon: "macExtras",
+    tag: "MAC",
+    items: [
+      { text: "Burn a playlist to CD as a mixtape" },
+      { text: "Bluetooth speaker menu" },
+      { text: "Floating mini player" },
+      { text: "Custom keyboard shortcuts" },
+    ],
+  },
+  {
+    title: "iPhone & iPad extras",
+    icon: "iosExtras",
+    tag: "IOS",
+    items: [
+      { text: "Home and lock-screen widgets" },
+      { text: "Siri Shortcuts" },
+    ],
+  },
+];
+
 export type Platform = {
   name: string;
   tag: string;

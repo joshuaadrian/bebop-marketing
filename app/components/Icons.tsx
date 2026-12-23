@@ -1,4 +1,4 @@
-import type { FeatureIcon } from "@/content/landing";
+import type { FeatureIcon, MoreFeatureIcon } from "@/content/landing";
 
 const stroke = {
   fill: "none",
@@ -99,4 +99,69 @@ export function PlatformGlyph({ kind }: { kind: "mac" | "phone" | "tablet" }) {
   if (kind === "mac") return <svg {...p}><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M2 19h20" /></svg>;
   if (kind === "phone") return <svg {...p}><rect x="7" y="2.5" width="10" height="19" rx="2.2" /><path d="M11 18.5h2" /></svg>;
   return <svg {...p}><rect x="4.5" y="2.5" width="15" height="19" rx="2" /><path d="M11 18.8h2" /></svg>;
+}
+
+export function MoreFeatureGlyph({ name }: { name: MoreFeatureIcon }) {
+  const p = {
+    width: 18,
+    height: 18,
+    viewBox: "0 0 24 24",
+    "aria-hidden": true,
+    focusable: false,
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 1.8,
+    strokeLinecap: "round" as const,
+    strokeLinejoin: "round" as const,
+  };
+  switch (name) {
+    case "playback":
+      return (
+        <svg {...p}>
+          <path d="M6 4v16M12 4v16M18 4v16" />
+          <rect x="4" y="13" width="4" height="3" rx="1" fill="currentColor" />
+          <rect x="10" y="7" width="4" height="3" rx="1" fill="currentColor" />
+          <rect x="16" y="11" width="4" height="3" rx="1" fill="currentColor" />
+        </svg>
+      );
+    case "library":
+      return <svg {...p}><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z" /></svg>;
+    case "sharing":
+      return (
+        <svg {...p}>
+          <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.7 2.7L21 8" />
+          <path d="M21 3v5h-5" />
+          <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.7-2.7L3 16" />
+          <path d="M8 16H3v5" />
+        </svg>
+      );
+    case "macHome":
+      return (
+        <svg {...p}>
+          <path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <path d="M9 22V13h6v9" />
+        </svg>
+      );
+    case "find":
+      return (
+        <svg {...p}>
+          <circle cx="11" cy="11" r="7.5" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+      );
+    case "macExtras":
+      return (
+        <svg {...p}>
+          <rect x="3" y="4" width="18" height="12" rx="1.5" />
+          <path d="M2 19h20" />
+        </svg>
+      );
+    case "iosExtras":
+      return (
+        <svg {...p}>
+          <rect x="7" y="2.5" width="10" height="19" rx="2.2" />
+          <path d="M11 18.5h2" />
+        </svg>
+      );
+  }
 }
