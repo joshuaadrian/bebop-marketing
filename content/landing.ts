@@ -5,7 +5,7 @@ export const site = {
   name: "Bebop",
   url: "https://bebopmusicplayer.com",
   supportEmail: "support@bebopmusicplayer.com",
-  title: "Bebop – Your music, your rules",
+  title: "Bebop – All yours. No algorithm.",
   description:
     "Play your own library from local folders, iCloud Drive and Dropbox. No streaming service. No suggestions. Just the music you chose.",
 };
@@ -30,7 +30,7 @@ export const appPrice = { amount: "$2.99", currency: "USD" };
 
 export const hero = {
   eyebrow: "BEBOP · MAC, IPHONE & IPAD",
-  titleLines: ["Your music,", "your rules"],
+  titleLines: ["All yours.", "No algorithm."],
   lead: "Play your own library from local folders, iCloud\u00a0Drive and Dropbox. No streaming service. No suggestions. Just the music you chose.",
   primary: "Download on the App Store",
   secondary: { label: "See features", href: "#features" },
@@ -254,7 +254,7 @@ export const platforms: Platform[] = [
 ];
 
 export const closingCta = {
-  heading: "Your music, your rules",
+  heading: "All yours. No algorithm.",
   body: "Bring the library you already own to your Mac, iPhone and iPad.",
   cta: "Download on the App Store",
 };
