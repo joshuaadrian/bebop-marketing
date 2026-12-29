@@ -242,14 +242,14 @@ export const platforms: Platform[] = [
     tag: "IOS 17+",
     body: "Your library in your pocket, with a mini player, full‑screen Now Playing, Jam and Discogs.",
     kind: "phone",
-    shot: { src: "/screens/iphone-now-playing.webp", alt: "Bebop on iPhone showing Now Playing", width: 1320, height: 2868 },
+    shot: { src: "/screens/iphone-now-playing.webp?v=2", alt: "Bebop on iPhone showing Now Playing", width: 1320, height: 2868 },
   },
   {
     name: "iPad",
     tag: "IPADOS 17+",
     body: "The iOS app on iPad, with a sidebar layout on larger screens.",
     kind: "tablet",
-    shot: { src: "/screens/ipad-albums.webp", alt: "Bebop on iPad showing Albums", width: 1320, height: 2868 },
+    shot: { src: "/screens/ipad-albums.webp?v=2", alt: "Bebop on iPad showing Albums", width: 1320, height: 2868 },
   },
 ];
 
