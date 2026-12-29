@@ -25,7 +25,7 @@ export const nav = {
 };
 
 /** Current app release; update when shipping a new build. */
-export const appVersion = "VERSION 1.0";
+export const appVersion = "VERSION 1.0.0";
 export const appPrice = { amount: "$2.99", currency: "USD" };
 
 export const hero = {
@@ -81,7 +81,7 @@ export const features: Feature[] = [
   },
   {
     title: "Jam together",
-    body: "Listen together on the same Wi‑Fi. Turn on an optional pairing code so only people with the code can join.",
+    body: "Listen together on the same Wi‑Fi. A pairing code is on by default, so only people with the code can join.",
     icon: "jam",
   },
   {
@@ -169,7 +169,7 @@ export const moreFeatureGroups: MoreFeatureGroup[] = [
     title: "Sharing & transfer",
     icon: "sharing",
     items: [
-      { text: "Share playlists by @username, no account needed" },
+      { text: "Share playlists by @username, no email needed" },
       { text: "Import and export .bebopplaylist files" },
       { text: "Import and export M3U playlists" },
       { text: "Back up and transfer between Macs and iOS (.bebopbackup)" },
@@ -285,7 +285,7 @@ export const privacySections: PolicySection[] = [
   },
   {
     title: "Optional Playlist Sharing",
-    body: "If you choose to claim a @username in Settings, Bebop sends your chosen username, optional display name, and a client-side SHA-256 hash of your recovery phrase to the Bebop sharing server (sharing.bebopmusicplayer.com, or a custom server you configure). When you send a playlist to a friend, only the playlist metadata (track titles, artists, and albums — never audio files) is stored in their inbox until they accept or dismiss it. No email address is required.",
+    body: "If you choose to claim a @username in Settings, Bebop sends your chosen username, optional display name, and a client-side SHA-256 hash of your recovery phrase to the Bebop sharing server (sharing.bebopmusicplayer.com, or a custom server you configure). When you send a playlist to a friend, only the playlist metadata (track titles, artists, and albums — never audio files) is stored in their inbox until they accept or dismiss it. No email address is required. You can permanently delete your sharing account at any time with Delete Account in Settings ▸ Sharing, which removes your username, display name, stored recovery phrase hash, and any playlists still waiting in inboxes from the sharing server.",
   },
   {
     title: "Optional Discogs Integration",
